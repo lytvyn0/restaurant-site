@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ресторан Bella Vita</title>
+
+  <meta
+    name="description"
+    content="Ресторан Bella Vita — онлайн бронювання столиків."
+  >
+
+  <meta
+    name="keywords"
+    content="ресторан, бронювання, кафе"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Ресторан Bella Vita</h1>
+</header>
+
+<nav>
+  <a href="#">Головна</a>
+  <a href="#">Меню</a>
+  <a href="#">Про нас</a>
+  <a href="#">Контакти</a>
+</nav>
+
+<main>
+
+  <section>
+    <h2>Ласкаво просимо!</h2>
+
+    <p>
+      Сучасний ресторан італійської кухні.
+    </p>
+  </section>
+
+  <section>
+    <h2>Наші переваги</h2>
+
+    <div>Свіжі продукти</div>
+    <div>Онлайн бронювання</div>
+    <div>Швидке обслуговування</div>
+  </section>
+
+  <section>
+    <h2>Бронювання столика</h2>
+
+    <form id="bookingForm">
+
+      <input
+        type="text"
+        placeholder="Ваше ім'я"
+        required
+      >
+
+      <input
+        type="tel"
+        placeholder="Телефон"
+        required
+      >
+
+      <textarea
+        placeholder="Ваше повідомлення"
+      ></textarea>
+
+      <button type="submit">
+        Забронювати
+      </button>
+
+      <div class="message" id="message"></div>
+
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Bella Vita</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
